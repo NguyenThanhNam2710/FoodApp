@@ -1,19 +1,18 @@
-//
-//  AppDelegate.swift
-//  FoodApp
-//
-//  Created by Nam Nguyễn Thành on 27/8/25.
-//
-
 import UIKit
 
 @main
 class AppDelegate: UIResponder, UIApplicationDelegate {
-
-
-
+    
+    var window: UIWindow?
+    
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         // Override point for customization after application launch.
+        if #available(iOS 13.0, *) { } else {
+            self.window = UIWindow(frame: UIScreen.main.bounds)
+            if let window = self.window {
+                SceneManager.shared.config(window)
+            }
+        }
         return true
     }
 

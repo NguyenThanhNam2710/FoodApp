@@ -6,30 +6,45 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		599732E12E5F0F22003A672A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 599732D82E5F0F22003A672A /* Assets.xcassets */; };
+		599732E32E5F0F22003A672A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 599732DB2E5F0F22003A672A /* LaunchScreen.storyboard */; };
+		599732E52E5F0F22003A672A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 599732D72E5F0F22003A672A /* AppDelegate.swift */; };
+		599732E62E5F0F22003A672A /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 599732DE2E5F0F22003A672A /* SceneDelegate.swift */; };
+		599732F12E5F0FE4003A672A /* UIApplication+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 599732F02E5F0FE4003A672A /* UIApplication+.swift */; };
+		599732F32E5F0FED003A672A /* ShowType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 599732F22E5F0FED003A672A /* ShowType.swift */; };
+		5997331E2E5F1068003A672A /* SwiftCommon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5997331C2E5F1068003A672A /* SwiftCommon.swift */; };
+		599733312E5F107E003A672A /* SceneManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 599733302E5F107E003A672A /* SceneManager.swift */; };
+		5997333D2E5F112D003A672A /* SplashViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 5997333C2E5F112D003A672A /* SplashViewController.xib */; };
+		5997333E2E5F112D003A672A /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5997333B2E5F112D003A672A /* SplashViewController.swift */; };
+		599733412E5F1147003A672A /* TypingLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5997333F2E5F1147003A672A /* TypingLabel.swift */; };
+		599733462E5F14D3003A672A /* Trash.zip in Resources */ = {isa = PBXBuildFile; fileRef = 599733452E5F14D3003A672A /* Trash.zip */; };
+		5997334A2E5F1530003A672A /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 599733492E5F152A003A672A /* ViewController.swift */; };
+		5997334D2E5F15BA003A672A /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5997334C2E5F15B5003A672A /* ViewModel.swift */; };
+		599733502E5F1756003A672A /* StyleProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5997334F2E5F1756003A672A /* StyleProtocol.swift */; };
+		599733522E5F17E0003A672A /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 599733512E5F17E0003A672A /* DataManager.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		599732BF2E5F0EFC003A672A /* FoodApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FoodApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		599732D72E5F0F22003A672A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		599732D82E5F0F22003A672A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		599732D92E5F0F22003A672A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		599732DA2E5F0F22003A672A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		599732DE2E5F0F22003A672A /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		599732F02E5F0FE4003A672A /* UIApplication+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIApplication+.swift"; sourceTree = "<group>"; };
+		599732F22E5F0FED003A672A /* ShowType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowType.swift; sourceTree = "<group>"; };
+		5997331C2E5F1068003A672A /* SwiftCommon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftCommon.swift; sourceTree = "<group>"; };
+		599733302E5F107E003A672A /* SceneManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneManager.swift; sourceTree = "<group>"; };
+		5997333B2E5F112D003A672A /* SplashViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewController.swift; sourceTree = "<group>"; };
+		5997333C2E5F112D003A672A /* SplashViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SplashViewController.xib; sourceTree = "<group>"; };
+		5997333F2E5F1147003A672A /* TypingLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypingLabel.swift; sourceTree = "<group>"; };
+		599733452E5F14D3003A672A /* Trash.zip */ = {isa = PBXFileReference; lastKnownFileType = archive.zip; path = Trash.zip; sourceTree = "<group>"; };
+		599733492E5F152A003A672A /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		5997334C2E5F15B5003A672A /* ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModel.swift; sourceTree = "<group>"; };
+		5997334F2E5F1756003A672A /* StyleProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StyleProtocol.swift; sourceTree = "<group>"; };
+		599733512E5F17E0003A672A /* DataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		599732D12E5F0EFE003A672A /* Exceptions for "FoodApp" folder in "FoodApp" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 599732BE2E5F0EFC003A672A /* FoodApp */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		599732C12E5F0EFC003A672A /* FoodApp */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				599732D12E5F0EFE003A672A /* Exceptions for "FoodApp" folder in "FoodApp" target */,
-			);
-			path = FoodApp;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		599732BC2E5F0EFC003A672A /* Frameworks */ = {
@@ -45,7 +60,7 @@
 		599732B62E5F0EFC003A672A = {
 			isa = PBXGroup;
 			children = (
-				599732C12E5F0EFC003A672A /* FoodApp */,
+				599732E02E5F0F22003A672A /* FoodApp */,
 				599732C02E5F0EFC003A672A /* Products */,
 			);
 			sourceTree = "<group>";
@@ -56,6 +71,118 @@
 				599732BF2E5F0EFC003A672A /* FoodApp.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		599732E02E5F0F22003A672A /* FoodApp */ = {
+			isa = PBXGroup;
+			children = (
+				599732D72E5F0F22003A672A /* AppDelegate.swift */,
+				599732DE2E5F0F22003A672A /* SceneDelegate.swift */,
+				599732ED2E5F0FCC003A672A /* Common */,
+				599732E82E5F0F28003A672A /* Scene */,
+				599732E92E5F0F2F003A672A /* Support Files */,
+			);
+			path = FoodApp;
+			sourceTree = "<group>";
+		};
+		599732E82E5F0F28003A672A /* Scene */ = {
+			isa = PBXGroup;
+			children = (
+				599732EA2E5F0F4F003A672A /* Splash */,
+			);
+			path = Scene;
+			sourceTree = "<group>";
+		};
+		599732E92E5F0F2F003A672A /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				599732D82E5F0F22003A672A /* Assets.xcassets */,
+				599732D92E5F0F22003A672A /* Info.plist */,
+				599732DB2E5F0F22003A672A /* LaunchScreen.storyboard */,
+			);
+			path = "Support Files";
+			sourceTree = "<group>";
+		};
+		599732EA2E5F0F4F003A672A /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				599733402E5F1147003A672A /* View */,
+				5997333B2E5F112D003A672A /* SplashViewController.swift */,
+				5997333C2E5F112D003A672A /* SplashViewController.xib */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		599732EC2E5F0F97003A672A /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				599732F02E5F0FE4003A672A /* UIApplication+.swift */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		599732ED2E5F0FCC003A672A /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				599733472E5F14D7003A672A /* Base */,
+				599733432E5F1438003A672A /* Trash */,
+				599732EC2E5F0F97003A672A /* Extension */,
+				599732EF2E5F0FDB003A672A /* Manager */,
+				5997331D2E5F1068003A672A /* SwiftCommon */,
+				599732EE2E5F0FD5003A672A /* Type */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		599732EE2E5F0FD5003A672A /* Type */ = {
+			isa = PBXGroup;
+			children = (
+				599732F22E5F0FED003A672A /* ShowType.swift */,
+				5997334F2E5F1756003A672A /* StyleProtocol.swift */,
+			);
+			path = Type;
+			sourceTree = "<group>";
+		};
+		599732EF2E5F0FDB003A672A /* Manager */ = {
+			isa = PBXGroup;
+			children = (
+				599733302E5F107E003A672A /* SceneManager.swift */,
+				599733512E5F17E0003A672A /* DataManager.swift */,
+			);
+			path = Manager;
+			sourceTree = "<group>";
+		};
+		5997331D2E5F1068003A672A /* SwiftCommon */ = {
+			isa = PBXGroup;
+			children = (
+				5997331C2E5F1068003A672A /* SwiftCommon.swift */,
+			);
+			path = SwiftCommon;
+			sourceTree = "<group>";
+		};
+		599733402E5F1147003A672A /* View */ = {
+			isa = PBXGroup;
+			children = (
+				5997333F2E5F1147003A672A /* TypingLabel.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		599733432E5F1438003A672A /* Trash */ = {
+			isa = PBXGroup;
+			children = (
+				599733452E5F14D3003A672A /* Trash.zip */,
+			);
+			path = Trash;
+			sourceTree = "<group>";
+		};
+		599733472E5F14D7003A672A /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				5997334C2E5F15B5003A672A /* ViewModel.swift */,
+				599733492E5F152A003A672A /* ViewController.swift */,
+			);
+			path = Base;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -72,9 +199,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				599732C12E5F0EFC003A672A /* FoodApp */,
 			);
 			name = FoodApp;
 			packageProductDependencies = (
@@ -122,6 +246,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				599733462E5F14D3003A672A /* Trash.zip in Resources */,
+				599732E12E5F0F22003A672A /* Assets.xcassets in Resources */,
+				599732E32E5F0F22003A672A /* LaunchScreen.storyboard in Resources */,
+				5997333D2E5F112D003A672A /* SplashViewController.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -132,10 +260,33 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5997334D2E5F15BA003A672A /* ViewModel.swift in Sources */,
+				599733522E5F17E0003A672A /* DataManager.swift in Sources */,
+				599732F12E5F0FE4003A672A /* UIApplication+.swift in Sources */,
+				5997333E2E5F112D003A672A /* SplashViewController.swift in Sources */,
+				599732E52E5F0F22003A672A /* AppDelegate.swift in Sources */,
+				5997334A2E5F1530003A672A /* ViewController.swift in Sources */,
+				599733502E5F1756003A672A /* StyleProtocol.swift in Sources */,
+				599732E62E5F0F22003A672A /* SceneDelegate.swift in Sources */,
+				599732F32E5F0FED003A672A /* ShowType.swift in Sources */,
+				599733312E5F107E003A672A /* SceneManager.swift in Sources */,
+				599733412E5F1147003A672A /* TypingLabel.swift in Sources */,
+				5997331E2E5F1068003A672A /* SwiftCommon.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		599732DB2E5F0F22003A672A /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				599732DA2E5F0F22003A672A /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		599732D32E5F0EFE003A672A /* Debug */ = {
@@ -146,12 +297,12 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = FoodApp/Info.plist;
+				INFOPLIST_FILE = "FoodApp/Support Files/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -173,12 +324,12 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = FoodApp/Info.plist;
+				INFOPLIST_FILE = "FoodApp/Support Files/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
